@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   description:
     "Portfolio of Rana Awais, a full-stack developer based in Islamabad building AI-native products with Next.js, Express, FastAPI, and the Gemini API.",
   metadataBase: new URL("https://ranaawais.dev"),
+  icons: {
+    icon: "/awais.jpg",
+  },
   openGraph: {
     title: "Rana Awais — Full-Stack & AI Developer",
     description:
